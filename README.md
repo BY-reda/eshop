@@ -1,30 +1,55 @@
-# E-Shop (Simple Version)
+# ESHOP - Premium E-commerce Platform
 
-This is a simplified version of the E-Shop project, perfect for getting started with a React + Node/Postgres stack.
+A modern, high-end e-commerce platform rebranded and redesigned for a premium digital experience.
 
 ## Features
-- Full Shop & Product views
-- Shopping Cart functionality
-- Basic Admin Dashboard (Products, Categories, Orders)
-- Authentication (Admin Login)
+- **Modern UI/UX**: Built with React, Tailwind CSS, and Framer Motion.
+- **Dynamic Storefront**: Home, Shop, Product Details, Cart, and Wishlist.
+- **Admin Command Center**: Complete dashboard for managing products, categories, orders, and inventory health.
+- **Responsive Design**: Optimized for all devices.
+- **Intelligence-Driven**: Data visualization and inventory analytics.
 
-## Removed Advanced Features
-- Homepage Boutique Editor
-- Complex Stock Management
-- Reviews Management
-- Advanced Settings
+## Tech Stack
+- **Frontend**: Vite, React, TypeScript, Tailwind CSS, Lucide React, Recharts.
+- **Backend**: Node.js, Express, PostgreSQL.
+- **State Management**: React Query, Context API.
 
-## Setup
+## Getting Started
 
-### Backend
-1. Go to `backend/node-postgres-backend`
-2. Install dependencies: `npm install`
-3. Copy `.env.example` to `.env` and fill in your database credentials.
-4. Run migrations from the `sql` folder.
-5. Start the server: `npm start`
+### Prerequisites
+- Node.js (v18+)
+- PostgreSQL (if running the full backend)
 
-### Frontend
-1. Go to `frontend`
-2. Install dependencies: `npm install`
-3. Copy `.env.example` to `.env` and fill in your Supabase credentials.
-4. Start the dev server: `npm run dev`
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd eshop-simple
+   ```
+
+2. **Frontend Setup**
+   ```bash
+   cd frontend
+   npm install
+   npm run dev
+   ```
+
+3. **Backend Setup**
+   ```bash
+   cd backend/node-postgres-backend
+   npm install
+   npm start
+   ```
+
+### Admin Access
+- **URL**: `http://localhost:8080/admin-panel/login`
+- **Email**: `admin@bencler.com`
+- **Password**: `admin`
+
+## Project Structure
+- `/frontend`: React application with Vite.
+- `/backend`: Node.js Express server with PostgreSQL integration.
+
+---
+*Created with focus on premium aesthetics and radical design.*
